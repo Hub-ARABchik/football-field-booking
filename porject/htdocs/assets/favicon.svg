@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Арена</title>
+  <rect width="64" height="64" rx="14" fill="#0B2B1E"/>
+  <circle cx="32" cy="32" r="22" fill="#CFF45A"/>
+  <g stroke="#0B2B1E" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M32 21.5 41.5 28.4 37.9 39.6H26.1L22.5 28.4Z" fill="#0B2B1E" stroke-linejoin="round"/>
+    <path d="M32 21.5V11"/>
+    <path d="M41.5 28.4 51.2 25.2"/>
+    <path d="M37.9 39.6 43.9 48"/>
+    <path d="M26.1 39.6 20.1 48"/>
+    <path d="M22.5 28.4 12.8 25.2"/>
+  </g>
+</svg>
