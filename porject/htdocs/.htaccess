@@ -1,0 +1,13 @@
+# Extra HTTP-layer protection for the private PHP config and its backup/lock names.
+# Keep the PHP-level guard in config.local.php as a second layer.
+<FilesMatch "(?i)^(?:config\.local\.php.*|config\.local\.(?!example\.php$).+\.php.*|\.config\.local\.php\.sw.*|\.#config\.local\.php.*|#config\.local\.php#)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        <IfModule mod_authz_host.c>
+            Order allow,deny
+            Deny from all
+        </IfModule>
+    </IfModule>
+</FilesMatch>
