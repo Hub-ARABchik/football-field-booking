@@ -1,5 +1,0 @@
-# Здесь лежат только аватары. Никакой код выполняться не должен.
-<FilesMatch "\.(php|phtml|php[0-9]|phar|pl|py|cgi)$">
-    Require all denied
-</FilesMatch>
-Options -ExecCGI -Indexes
